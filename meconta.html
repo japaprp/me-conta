@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>me conta · sua rede, sua voz</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; font-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Me Conta · demonstração offline</title>
 <style>
 /* ===== RESET & TOKENS ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -23,12 +24,12 @@
   --bd:     rgba(255,255,255,0.07);
   --bd2:    rgba(255,255,255,0.13);
   --tx:     #e2e2f0;
-  --muted:  #7070a0;
+  --muted:  #9a9ac2;
   --rad:    16px;
 }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'DM Sans', system-ui, sans-serif;
   background: var(--bg);
   color: var(--tx);
   min-height: 100vh;
@@ -62,7 +63,7 @@ body {
   border-bottom: 1px solid var(--bd);
 }
 .logo {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', system-ui, sans-serif;
   font-size: 1.55rem; font-weight: 800;
   letter-spacing: -1px;
   background: linear-gradient(135deg, var(--red), var(--orange), var(--yellow));
@@ -85,7 +86,7 @@ body {
   width: 100%;
   background: var(--s1); border: 1px solid var(--bd);
   border-radius: 40px; padding: 7px 14px 7px 36px;
-  color: var(--tx); font-family: 'DM Sans', sans-serif; font-size: .85rem;
+  color: var(--tx); font-family: 'DM Sans', system-ui, sans-serif; font-size: .85rem;
   outline: none; transition: border-color .3s;
 }
 .search-wrap input:focus { border-color: rgba(34,211,238,.45); }
@@ -155,7 +156,7 @@ body {
 .card:hover { border-color: var(--bd2); }
 .ch {
   padding: 12px 15px;
-  font-family: 'Syne', sans-serif; font-size: .68rem; font-weight: 700;
+  font-family: 'Syne', system-ui, sans-serif; font-size: .68rem; font-weight: 700;
   color: var(--muted); text-transform: uppercase; letter-spacing: .7px;
   border-bottom: 1px solid var(--bd);
   display: flex; align-items: center; justify-content: space-between;
@@ -202,7 +203,7 @@ body {
   box-shadow: 0 0 7px var(--green);
 }
 .prof-body { padding: 42px 15px 14px; }
-.prof-name { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 700; }
+.prof-name { font-family: 'Syne', system-ui, sans-serif; font-size: 1.05rem; font-weight: 700; }
 .prof-handle { font-size: .75rem; color: var(--muted); margin-top: 1px; }
 .prof-bio { font-size: .78rem; color: var(--muted); margin-top: 7px; line-height: 1.55; font-style: italic; }
 .prof-stats {
@@ -216,7 +217,7 @@ body {
 }
 .pstat:hover { background: var(--s2); }
 .pstat-n {
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: .98rem;
+  font-family: 'Syne', system-ui, sans-serif; font-weight: 700; font-size: .98rem;
   background: linear-gradient(135deg, var(--cyan), var(--violet));
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
 }
@@ -250,7 +251,7 @@ body {
 .karma-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
 .karma-lbl { font-size: .76rem; font-weight: 600; }
 .karma-val {
-  font-family: 'Syne', sans-serif; font-weight: 700;
+  font-family: 'Syne', system-ui, sans-serif; font-weight: 700;
   background: linear-gradient(135deg, var(--green), var(--cyan));
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
 }
@@ -325,7 +326,7 @@ body {
 .comp-ta {
   flex: 1; background: var(--s1); border: 1px solid var(--bd);
   border-radius: 11px; padding: 11px 13px;
-  color: var(--tx); font-family: 'DM Sans', sans-serif; font-size: .88rem;
+  color: var(--tx); font-family: 'DM Sans', system-ui, sans-serif; font-size: .88rem;
   resize: none; outline: none; min-height: 66px; line-height: 1.6;
   transition: border-color .3s;
 }
@@ -340,7 +341,7 @@ body {
   display: flex; align-items: center; gap: 5px;
   padding: 6px 11px; border-radius: 8px;
   background: none; border: 1px solid var(--bd);
-  color: var(--muted); font-family: 'DM Sans', sans-serif;
+  color: var(--muted); font-family: 'DM Sans', system-ui, sans-serif;
   font-size: .76rem; font-weight: 500; cursor: pointer;
   transition: all .2s;
 }
@@ -348,14 +349,14 @@ body {
 .priv-sel {
   background: var(--s1); border: 1px solid var(--bd);
   border-radius: 8px; padding: 6px 10px;
-  color: var(--muted); font-family: 'DM Sans', sans-serif;
+  color: var(--muted); font-family: 'DM Sans', system-ui, sans-serif;
   font-size: .76rem; outline: none; cursor: pointer;
 }
 .priv-sel option { background: var(--s1); }
 .pub-btn {
   margin-left: auto; padding: 7px 20px; border-radius: 9px;
   border: none; background: linear-gradient(135deg, var(--red), var(--violet));
-  color: #fff; font-family: 'DM Sans', sans-serif;
+  color: #fff; font-family: 'DM Sans', system-ui, sans-serif;
   font-weight: 600; font-size: .82rem; cursor: pointer;
   transition: opacity .2s, transform .2s;
   box-shadow: 0 4px 18px rgba(232,68,90,.25);
@@ -458,7 +459,7 @@ body {
   background: var(--s1); border: 1px solid var(--bd);
   color: var(--muted); font-size: .76rem; font-weight: 600;
   cursor: pointer; transition: all .2s;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'DM Sans', system-ui, sans-serif;
 }
 .pr-btn:hover { transform: scale(1.04); }
 .pr-btn.liked { background: rgba(232,68,90,.12); border-color: rgba(232,68,90,.3); color: var(--red); }
@@ -488,7 +489,7 @@ body {
 .cmt-inp {
   flex: 1; background: var(--s1); border: 1px solid var(--bd);
   border-radius: 20px; padding: 7px 13px;
-  color: var(--tx); font-family: 'DM Sans', sans-serif; font-size: .8rem;
+  color: var(--tx); font-family: 'DM Sans', system-ui, sans-serif; font-size: .8rem;
   outline: none; transition: border-color .3s;
 }
 .cmt-inp:focus { border-color: rgba(34,211,238,.4); }
@@ -535,7 +536,7 @@ body {
   padding: 5px 11px; border-radius: 8px;
   background: linear-gradient(135deg, var(--cyan), var(--violet));
   border: none; color: #fff;
-  font-family: 'DM Sans', sans-serif; font-size: .7rem; font-weight: 600;
+  font-family: 'DM Sans', system-ui, sans-serif; font-size: .7rem; font-weight: 600;
   cursor: pointer; transition: opacity .2s, transform .2s;
 }
 .add-btn:hover { opacity: .85; transform: scale(1.05); }
@@ -571,7 +572,7 @@ body {
 .join-btn {
   padding: 5px 10px; border-radius: 8px;
   background: var(--s2); border: 1px solid var(--bd);
-  color: var(--muted); font-family: 'DM Sans', sans-serif;
+  color: var(--muted); font-family: 'DM Sans', system-ui, sans-serif;
   font-size: .7rem; font-weight: 600; cursor: pointer;
   transition: all .2s; flex-shrink: 0;
 }
@@ -585,7 +586,7 @@ body {
 .trend-item:last-child { border-bottom: none; }
 .trend-item:hover { background: var(--s1); }
 .trend-n {
-  font-family: 'Syne', sans-serif; font-size: 1.25rem; font-weight: 800;
+  font-family: 'Syne', system-ui, sans-serif; font-size: 1.25rem; font-weight: 800;
   min-width: 26px; text-align: center;
   background: linear-gradient(135deg, var(--red), var(--orange));
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
@@ -606,7 +607,7 @@ body {
   padding: 5px 10px; border-radius: 8px;
   background: linear-gradient(135deg, var(--red), var(--orange));
   border: none; color: #fff;
-  font-family: 'DM Sans', sans-serif; font-size: .68rem; font-weight: 600;
+  font-family: 'DM Sans', system-ui, sans-serif; font-size: .68rem; font-weight: 600;
   cursor: pointer; transition: opacity .2s; flex-shrink: 0;
 }
 .wish-btn:hover { opacity: .85; }
@@ -688,7 +689,8 @@ body {
 }
 .chat-panel {
   position: absolute; bottom: 62px; right: 0;
-  width: 328px;
+  width: min(328px, calc(100vw - 44px));
+  max-height: calc(100dvh - 96px);
   background: var(--s0); border: 1px solid var(--bd);
   border-radius: 18px; overflow: hidden;
   display: none; flex-direction: column;
@@ -702,7 +704,7 @@ body {
   background: linear-gradient(135deg, var(--cyan), var(--violet));
   display: flex; align-items: center; gap: 9px;
 }
-.cp-title { font-family: 'Syne', sans-serif; font-weight: 700; color: #fff; flex: 1; font-size: .95rem; }
+.cp-title { font-family: 'Syne', system-ui, sans-serif; font-weight: 700; color: #fff; flex: 1; font-size: .95rem; }
 .cp-acts { display: flex; gap: 5px; }
 .cp-act {
   width: 26px; height: 26px; border-radius: 7px;
@@ -724,7 +726,7 @@ body {
 .cp-search input {
   width: 100%; background: var(--s1); border: 1px solid var(--bd);
   border-radius: 20px; padding: 6px 11px;
-  color: var(--tx); font-family: 'DM Sans', sans-serif; font-size: .78rem; outline: none;
+  color: var(--tx); font-family: 'DM Sans', system-ui, sans-serif; font-size: .78rem; outline: none;
 }
 .cp-search input::placeholder { color: var(--muted); }
 .contact-list { max-height: 250px; overflow-y: auto; scrollbar-width: thin; }
@@ -733,6 +735,7 @@ body {
   padding: 9px 13px; cursor: pointer; transition: background .2s;
 }
 .contact:hover { background: var(--s1); }
+.contact:focus-visible { outline: 2px solid var(--cyan); outline-offset: -2px; }
 .c-av-wrap { position: relative; }
 .c-online {
   position: absolute; bottom: 0; right: 0;
@@ -750,7 +753,7 @@ body {
   font-size: .58rem; font-weight: 700;
   padding: 1px 5px; border-radius: 8px;
 }
-.msg-area { display: none; flex-direction: column; }
+.msg-area { display: none; flex-direction: column; min-height: 0; }
 .msg-area.open { display: flex; }
 .msg-head {
   display: flex; align-items: center; gap: 9px;
@@ -796,9 +799,9 @@ body {
   border-top: 1px solid var(--bd); align-items: flex-end;
 }
 .msg-inp {
-  flex: 1; background: var(--s1); border: 1px solid var(--bd);
+  flex: 1; min-width: 0; background: var(--s1); border: 1px solid var(--bd);
   border-radius: 13px; padding: 7px 11px;
-  color: var(--tx); font-family: 'DM Sans', sans-serif; font-size: .8rem;
+  color: var(--tx); font-family: 'DM Sans', system-ui, sans-serif; font-size: .8rem;
   outline: none; resize: none; max-height: 78px;
   transition: border-color .3s;
 }
@@ -810,16 +813,17 @@ body {
 /* ===== NOTIFICATIONS DRAWER ===== */
 .notif-panel {
   position: fixed; top: 56px; right: 14px; z-index: 150;
-  width: 330px; background: var(--s0); border: 1px solid var(--bd);
+  width: min(330px, calc(100vw - 28px)); max-height: calc(100dvh - 70px);
+  background: var(--s0); border: 1px solid var(--bd);
   border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.55);
-  display: none; animation: panUp .3s ease; overflow: hidden;
+  display: none; animation: panUp .3s ease; overflow-y: auto;
 }
 .notif-panel.open { display: block; }
 .np-head {
   padding: 13px 15px; border-bottom: 1px solid var(--bd);
   display: flex; align-items: center; justify-content: space-between;
 }
-.np-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: .93rem; }
+.np-title { font-family: 'Syne', system-ui, sans-serif; font-weight: 700; font-size: .93rem; }
 .np-mark { font-size: .72rem; color: var(--cyan); cursor: pointer; }
 .np-mark:hover { text-decoration: underline; }
 .notif-item {
@@ -903,16 +907,49 @@ body {
   .lcol { display: none; }
   .topnav { display: none; }
 }
+
+/* Local demo notice, readable form labels and visible keyboard focus. */
+.demo-skip { position: absolute; z-index: 1000; inset: 8px auto auto 8px; padding: .6rem; background: #151530; color: #e2e2f0; transform: translateY(-180%); }
+.demo-skip:focus { transform: translateY(0); }
+.demo-notice { position: relative; z-index: 1; margin: 1rem auto 0; padding: .75rem .95rem; width: min(1252px, calc(100% - 28px)); background: #151530; border: 1px solid #37375e; border-radius: 12px; overflow-wrap: anywhere; }
+.demo-notice h1 { font-size: clamp(.94rem, 2.25vw, 1.15rem); margin-bottom: .22rem; line-height: 1.45; color: #f0eaff; }
+.demo-notice p { font-size: .82rem; color: #c2c2e5; }
+.chat-simulated { padding: .42rem .64rem; border-bottom: 1px solid var(--bd); color: #d2d2eb; font-size: .75rem; }
+.cp-head { background: #373463; }
+.cp-title { min-width: 0; line-height: 1.25; }
+.cp-act { min-width: 30px; min-height: 30px; }
+.msg-ico, .msg-back, .send-btn { min-width: 30px; min-height: 30px; }
+:focus-visible { outline: 2px solid #80eeff; outline-offset: 2px; }
+.search-wrap, .wrap > *, .msg-inp, .msg-hd-inf { min-width: 0; }
+.msg { overflow-wrap: anywhere; }
+@media (max-width: 620px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); }
+  .chat-wrap { right: 12px; bottom: 12px; }
+  .chat-panel { width: min(328px, calc(100vw - 28px)); }
+}
+@media (max-width: 460px) {
+  .topbar { flex-wrap: wrap; padding: 6px 10px; height: auto; gap: 4px 9px; }
+  .topright { gap: 4px; }
+  .tb-ico, .me-av { width: 29px; height: 29px; }
+  .search-wrap { flex: 1 0 100%; max-width: none; order: 3; }
+  .msg-input-row { gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+.vis-tm, .scrap-tm { opacity: 1; }
+.pr-btn.liked { color: #ff98ab; }
 </style>
 </head>
 <body>
+<a class="demo-skip" href="#demo-feed">Pular para o conteúdo</a>
 
 <div class="bg-glow"></div>
 
 <!-- LIGHTBOX -->
-<div class="lightbox" id="lb">
-  <button class="lb-close" onclick="closeLb()">✕</button>
-  <div class="lb-em" id="lbEm">🌊</div>
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Galeria fictícia de imagens">
+  <button class="lb-close" type="button" aria-label="Fechar galeria" onclick="closeLb()">✕</button>
+  <div class="lb-em" id="lbEm" role="status" aria-label="Item da galeria">🌊</div>
   <div class="lb-nav">
     <button class="lb-btn" onclick="lbNav(-1)">← Anterior</button>
     <button class="lb-btn" onclick="lbNav(1)">Próxima →</button>
@@ -948,14 +985,14 @@ body {
 </div>
 
 <!-- TOAST STACK -->
-<div class="toast-stack" id="toastStack"></div>
+<div class="toast-stack" id="toastStack" role="status" aria-live="polite"></div>
 
 <!-- ====== TOPBAR ====== -->
-<nav class="topbar">
+<nav class="topbar" aria-label="Navegação da demonstração">
   <div class="logo">me conta</div>
   <div class="search-wrap">
     <span class="search-icon">🔍</span>
-    <input type="text" placeholder="Buscar pessoas, comunidades, posts…" oninput="handleSearch(this.value)">
+    <input type="text" autocomplete="off" aria-label="Pesquisar no feed fictício" placeholder="Buscar pessoas, comunidades, posts…" oninput="handleSearch(this.value)">
   </div>
   <div class="topnav">
     <div class="tn active" onclick="setTn(this,'Feed')"><span class="tn-ico">🏠</span><span class="tn-lbl">Feed</span></div>
@@ -966,13 +1003,17 @@ body {
   </div>
   <div class="topright">
     <div class="tb-ico" onclick="toggleNotif()">🔔<div class="badge" id="notifBadge">3</div></div>
-    <div class="tb-ico" onclick="toggleChat()">💬<div class="badge">2</div></div>
+    <button class="tb-ico" type="button" data-chat-launcher aria-label="Abrir mensagens pelo menu" aria-controls="chatPanel" aria-expanded="false" onclick="toggleChat(this)">💬<span class="badge" aria-hidden="true">2</span></button>
     <div class="tb-ico" onclick="toast('🛍️ Marketplace em breve!')">🛍️</div>
     <div class="tb-ico" onclick="toast('⚙️ Configurações em breve!')">⚙️</div>
     <div class="me-av" onclick="toast('👤 Ver perfil completo')">A</div>
   </div>
 </nav>
 
+<header class="demo-notice" id="demo-notice">
+  <h1>Demonstração • dados fictícios / não envia mensagens</h1>
+  <p>Sem conta, login ou internet. O que você escrever aqui se perde ao recarregar ou fechar a página.</p>
+</header>
 <!-- ====== MAIN LAYOUT ====== -->
 <div class="wrap">
 
@@ -1038,7 +1079,7 @@ body {
       <div class="chips">
         <div class="chip" style="background:rgba(52,211,153,.12);color:var(--green)">💚 Confiável</div>
         <div class="chip" style="background:rgba(34,211,238,.12);color:var(--cyan)">💙 Ativo</div>
-        <div class="chip" style="background:rgba(232,68,90,.12);color:var(--red)">❤️ Popular</div>
+        <div class="chip" style="background:rgba(232,68,90,.12);color:#ff98ab">❤️ Popular</div>
         <div class="chip" style="background:rgba(250,204,21,.12);color:var(--yellow)">⭐ Destaque</div>
       </div>
     </div>
@@ -1065,7 +1106,7 @@ body {
   <!-- Visitantes -->
   <div class="card">
     <div class="ch">👁️ Quem me visitou <span class="ch-action" onclick="toast('👁️ Ver todos os visitantes')">Ver todos</span></div>
-    <div class="visitors">
+    <div class="visitors" role="region" tabindex="0" aria-label="Visitas fictícias">
       <div class="vis" onclick="toast('📄 Perfil de Marcos')"><div class="vis-av avc" style="width:42px;height:42px;font-size:.88rem">M</div><div class="vis-nm">Marcos</div><div class="vis-tm">há 2h</div></div>
       <div class="vis" onclick="toast('📄 Perfil de Luísa')"><div class="vis-av avb" style="width:42px;height:42px;font-size:.88rem">L</div><div class="vis-nm">Luísa</div><div class="vis-tm">há 5h</div></div>
       <div class="vis" onclick="toast('📄 Perfil de Julia')"><div class="vis-av ave" style="width:42px;height:42px;font-size:.88rem">J</div><div class="vis-nm">Julia</div><div class="vis-tm">ontem</div></div>
@@ -1077,10 +1118,10 @@ body {
 </aside>
 
 <!-- ===== CENTER ===== -->
-<main style="display:flex;flex-direction:column">
+<main id="demo-feed" aria-label="Feed da demonstração" tabindex="-1" style="display:flex;flex-direction:column">
 
   <!-- Stories -->
-  <div class="stories">
+  <div class="stories" role="region" tabindex="0" aria-label="Histórias fictícias">
     <div class="story" onclick="toast('➕ Adicionar status')">
       <div class="story-ring" style="background:var(--s2);animation:none">
         <div class="story-in" style="background:var(--s2);font-size:1.4rem;color:var(--muted)">+</div>
@@ -1098,7 +1139,7 @@ body {
   <div class="composer">
     <div class="comp-top">
       <div class="av ava" style="width:40px;height:40px;font-size:.92rem;flex-shrink:0">A</div>
-      <textarea class="comp-ta" id="postTa" placeholder="Me conta o que está rolando, Ana? 😊" rows="3"></textarea>
+      <textarea class="comp-ta" id="postTa" autocomplete="off" aria-label="Texto da publicação fictícia" placeholder="Me conta o que está rolando, Ana? 😊" rows="3"></textarea>
     </div>
     <div class="comp-tools">
       <button class="ctool" onclick="toast('📸 Selecionar foto')">📸 Foto</button>
@@ -1106,12 +1147,12 @@ body {
       <button class="ctool" onclick="toast('📍 Adicionar local')">📍 Local</button>
       <button class="ctool" onclick="toast('🎵 Adicionar música')">🎵 Música</button>
       <button class="ctool" onclick="toast('📊 Criar enquete')">📊 Enquete</button>
-      <select class="priv-sel" id="privSel">
+      <select class="priv-sel" id="privSel" aria-label="Visibilidade simulada da publicação">
         <option>🌍 Público</option>
         <option>👥 Amigos</option>
         <option>🔒 Só eu</option>
       </select>
-      <button class="pub-btn" onclick="publishPost()">Publicar</button>
+      <button class="pub-btn" onclick="publishPost()">Simular publicação</button>
     </div>
   </div>
 
@@ -1126,18 +1167,18 @@ body {
           <div class="ph-name">Luísa Mendonça <span class="v-badge">✓</span></div>
           <div class="ph-meta"><span>há 23 min</span>·<span>🌍 Público</span><span class="feeling-tag">🎨 Inspirada</span></div>
         </div>
-        <button class="more-btn" onclick="toast('⋯ Opções do post')">⋯</button>
+        <button class="more-btn" aria-label="Opções da publicação fictícia" onclick="toast('⋯ Opções do post')">⋯</button>
       </div>
       <div class="pb">
         Finalmente fui à exposição que estava esperando há meses! A arte contemporânea tem esse poder incrível de te fazer sentir coisas que você não consegue nem nomear. 🎨✨<br><br>
         <span class="ht">#artecontemporanea</span> <span class="ht">#cultura</span> <span class="mn">@museu_arte_sp</span>
       </div>
       <div class="media g2">
-        <div class="mi" onclick="openLb(['🎨','🖼️','🏛️','✨'],0)">
+        <div class="mi" role="button" tabindex="0" aria-label="Abrir item da galeria 1" onclick="openLb(['🎨','🖼️','🏛️','✨'],0,this)">
           <div class="mi-inner" style="background:linear-gradient(135deg,#1a1a38,#2d1b69)">🎨</div>
           <div class="mi-ov">🔍 Ampliar</div>
         </div>
-        <div class="mi" onclick="openLb(['🎨','🖼️','🏛️','✨'],1)">
+        <div class="mi" role="button" tabindex="0" aria-label="Abrir item da galeria 2" onclick="openLb(['🎨','🖼️','🏛️','✨'],1,this)">
           <div class="mi-inner" style="background:linear-gradient(135deg,#1b2838,#1a1a4a)">🖼️</div>
           <div class="mi-ov">🔍</div>
         </div>
@@ -1149,7 +1190,7 @@ body {
       <div class="pr">
         <button class="pr-btn" onclick="toggleLike(this)">❤️ 84</button>
         <button class="pr-btn" onclick="toggleCmt(this)">💬 12</button>
-        <button class="pr-btn" onclick="toast('↗️ Link copiado!')">↗️ Compartilhar</button>
+        <button class="pr-btn" onclick="toast('Compartilhamento indisponível nesta demonstração.')">↗️ Compartilhar</button>
         <button class="pr-btn" onclick="toggleSave(this)">🔖 Salvar</button>
         <div class="emojis">
           <div class="ep" onclick="toast('😮 Reação enviada!')">😮</div>
@@ -1168,8 +1209,8 @@ body {
         </div>
         <div class="cmt-row">
           <div class="av ava" style="width:28px;height:28px;font-size:.72rem">A</div>
-          <input class="cmt-inp" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
-          <button class="send-btn" onclick="sendCmt(this.previousElementSibling)">➤</button>
+          <input class="cmt-inp" autocomplete="off" aria-label="Escrever comentário fictício" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
+          <button class="send-btn" aria-label="Simular comentário ou recado" onclick="sendCmt(this.previousElementSibling)">➤</button>
         </div>
       </div>
     </div>
@@ -1182,7 +1223,7 @@ body {
           <div class="ph-name">Marcos Vinicius</div>
           <div class="ph-meta"><span>há 1h 20min</span>·<span>👥 Amigos</span></div>
         </div>
-        <button class="more-btn" onclick="toast('⋯ Opções do post')">⋯</button>
+        <button class="more-btn" aria-label="Opções da publicação fictícia" onclick="toast('⋯ Opções do post')">⋯</button>
       </div>
       <div class="pb">
         Saudades da rede social que foi — mas esse <b>me conta</b> tá chegando com tudo! 🚀<br><br>
@@ -1204,7 +1245,7 @@ body {
       <div class="pr">
         <button class="pr-btn liked" onclick="toggleLike(this)">❤️ 203</button>
         <button class="pr-btn" onclick="toggleCmt(this)">💬 47</button>
-        <button class="pr-btn" onclick="toast('↗️ Link copiado!')">↗️ Compartilhar</button>
+        <button class="pr-btn" onclick="toast('Compartilhamento indisponível nesta demonstração.')">↗️ Compartilhar</button>
         <button class="pr-btn" onclick="toggleSave(this)">🔖 Salvar</button>
         <div class="emojis">
           <div class="ep" onclick="toast('😂 Reação enviada!')">😂</div>
@@ -1219,8 +1260,8 @@ body {
         </div>
         <div class="cmt-row">
           <div class="av ava" style="width:28px;height:28px;font-size:.72rem">A</div>
-          <input class="cmt-inp" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
-          <button class="send-btn" onclick="sendCmt(this.previousElementSibling)">➤</button>
+          <input class="cmt-inp" autocomplete="off" aria-label="Escrever comentário fictício" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
+          <button class="send-btn" aria-label="Simular comentário ou recado" onclick="sendCmt(this.previousElementSibling)">➤</button>
         </div>
       </div>
     </div>
@@ -1233,19 +1274,19 @@ body {
           <div class="ph-name">Rafael Borges <span class="v-badge">✓</span></div>
           <div class="ph-meta"><span>há 3h</span>·<span>🌍 Público</span><span class="feeling-tag">🌊 Na praia</span></div>
         </div>
-        <button class="more-btn" onclick="toast('⋯ Opções do post')">⋯</button>
+        <button class="more-btn" aria-label="Opções da publicação fictícia" onclick="toast('⋯ Opções do post')">⋯</button>
       </div>
       <div class="pb">Fim de semana absolutamente perfeito! 🌊☀️ O mar estava incrível e a companhia melhor ainda. Momentos assim são pra guardar pra sempre 💙<br><br><span class="ht">#praia</span> <span class="ht">#verão</span></div>
       <div class="media g3">
-        <div class="mi" onclick="openLb(['🌊','☀️','🏖️'],0)">
+        <div class="mi" role="button" tabindex="0" aria-label="Abrir item da galeria 1" onclick="openLb(['🌊','☀️','🏖️'],0,this)">
           <div class="mi-inner" style="background:linear-gradient(135deg,#0a1628,#1a3a5c)">🌊</div>
           <div class="mi-ov">🔍 Ampliar</div>
         </div>
-        <div class="mi" onclick="openLb(['🌊','☀️','🏖️'],1)">
+        <div class="mi" role="button" tabindex="0" aria-label="Abrir item da galeria 2" onclick="openLb(['🌊','☀️','🏖️'],1,this)">
           <div class="mi-inner" style="background:linear-gradient(135deg,#2d1b00,#4a3000)">☀️</div>
           <div class="mi-ov">🔍</div>
         </div>
-        <div class="mi" onclick="openLb(['🌊','☀️','🏖️'],2)">
+        <div class="mi" role="button" tabindex="0" aria-label="Abrir item da galeria 3" onclick="openLb(['🌊','☀️','🏖️'],2,this)">
           <div class="mi-inner" style="background:linear-gradient(135deg,#1a1a0a,#2a2a1a)">🏖️</div>
           <div class="mi-ov">🔍</div>
         </div>
@@ -1257,7 +1298,7 @@ body {
       <div class="pr">
         <button class="pr-btn" onclick="toggleLike(this)">❤️ 156</button>
         <button class="pr-btn" onclick="toggleCmt(this)">💬 28</button>
-        <button class="pr-btn" onclick="toast('↗️ Link copiado!')">↗️ Compartilhar</button>
+        <button class="pr-btn" onclick="toast('Compartilhamento indisponível nesta demonstração.')">↗️ Compartilhar</button>
         <button class="pr-btn" onclick="toggleSave(this)">🔖 Salvar</button>
         <div class="emojis">
           <div class="ep" onclick="toast('😍 Reação enviada!')">😍</div>
@@ -1268,8 +1309,8 @@ body {
       <div class="cmts">
         <div class="cmt-row">
           <div class="av ava" style="width:28px;height:28px;font-size:.72rem">A</div>
-          <input class="cmt-inp" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
-          <button class="send-btn" onclick="sendCmt(this.previousElementSibling)">➤</button>
+          <input class="cmt-inp" autocomplete="off" aria-label="Escrever comentário fictício" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
+          <button class="send-btn" aria-label="Simular comentário ou recado" onclick="sendCmt(this.previousElementSibling)">➤</button>
         </div>
       </div>
     </div>
@@ -1282,7 +1323,7 @@ body {
           <div class="ph-name">Julia Ramos</div>
           <div class="ph-meta"><span>há 5h</span>·<span>🌍 Público</span></div>
         </div>
-        <button class="more-btn" onclick="toast('⋯ Opções do post')">⋯</button>
+        <button class="more-btn" aria-label="Opções da publicação fictícia" onclick="toast('⋯ Opções do post')">⋯</button>
       </div>
       <div class="pb">A pergunta que não quer calar 👇</div>
       <div class="poll-wrap">
@@ -1306,13 +1347,13 @@ body {
       <div class="pr">
         <button class="pr-btn" onclick="toggleLike(this)">❤️ 89</button>
         <button class="pr-btn" onclick="toggleCmt(this)">💬 31</button>
-        <button class="pr-btn" onclick="toast('↗️ Link copiado!')">↗️ Compartilhar</button>
+        <button class="pr-btn" onclick="toast('Compartilhamento indisponível nesta demonstração.')">↗️ Compartilhar</button>
       </div>
       <div class="cmts">
         <div class="cmt-row">
           <div class="av ava" style="width:28px;height:28px;font-size:.72rem">A</div>
-          <input class="cmt-inp" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
-          <button class="send-btn" onclick="sendCmt(this.previousElementSibling)">➤</button>
+          <input class="cmt-inp" autocomplete="off" aria-label="Escrever comentário fictício" placeholder="Escrever comentário…" onkeypress="if(event.key==='Enter')sendCmt(event.target)">
+          <button class="send-btn" aria-label="Simular comentário ou recado" onclick="sendCmt(this.previousElementSibling)">➤</button>
         </div>
       </div>
     </div>
@@ -1331,7 +1372,7 @@ body {
       <div class="sug-inf"><div class="sug-nm">Carla Souza</div><div class="sug-mt">👥 14 amigos em comum</div></div>
       <div class="sug-acts">
         <button class="add-btn" onclick="addFriend(this,'Carla')">+ Adicionar</button>
-        <button class="skip-btn" onclick="skipSuggest(this)">✕</button>
+        <button class="skip-btn" aria-label="Remover sugestão fictícia" onclick="skipSuggest(this)">✕</button>
       </div>
     </div>
     <div class="suggest">
@@ -1339,7 +1380,7 @@ body {
       <div class="sug-inf"><div class="sug-nm">Thiago Lima</div><div class="sug-mt">👥 8 amigos em comum</div></div>
       <div class="sug-acts">
         <button class="add-btn" onclick="addFriend(this,'Thiago')">+ Adicionar</button>
-        <button class="skip-btn" onclick="skipSuggest(this)">✕</button>
+        <button class="skip-btn" aria-label="Remover sugestão fictícia" onclick="skipSuggest(this)">✕</button>
       </div>
     </div>
     <div class="suggest">
@@ -1347,7 +1388,7 @@ body {
       <div class="sug-inf"><div class="sug-nm">Beatriz Santos</div><div class="sug-mt">👥 22 amigos em comum</div></div>
       <div class="sug-acts">
         <button class="add-btn" onclick="addFriend(this,'Beatriz')">+ Adicionar</button>
-        <button class="skip-btn" onclick="skipSuggest(this)">✕</button>
+        <button class="skip-btn" aria-label="Remover sugestão fictícia" onclick="skipSuggest(this)">✕</button>
       </div>
     </div>
   </div>
@@ -1388,7 +1429,7 @@ body {
     <div class="anniv-item">
       <div class="av avc" style="width:36px;height:36px;font-size:.82rem">M</div>
       <div class="anniv-inf"><div class="anniv-nm">Marcos Vinicius 🎉</div><div class="anniv-sub">Hoje é o aniversário dele!</div></div>
-      <button class="wish-btn" onclick="toast('🎂 Parabéns enviado para Marcos!')">🎂 Parabenizar</button>
+      <button class="wish-btn" onclick="toast('Parabéns simulados. Nada foi enviado.')">🎂 Parabenizar</button>
     </div>
     <div class="anniv-item">
       <div class="av avf" style="width:36px;height:36px;font-size:.82rem">P</div>
@@ -1410,11 +1451,11 @@ body {
   <div class="card">
     <div class="ch">📸 Meu Álbum <span class="ch-action" onclick="toast('📸 Ver álbum completo')">Ver tudo</span></div>
     <div class="album-grid">
-      <div class="album-cell" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],0)"><div class="album-em">🌊</div><div class="album-ov">🔍</div></div>
-      <div class="album-cell" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],1)"><div class="album-em">🎨</div><div class="album-ov">🔍</div></div>
-      <div class="album-cell" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],2)"><div class="album-em">🌳</div><div class="album-ov">🔍</div></div>
-      <div class="album-cell" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],3)"><div class="album-em">🌇</div><div class="album-ov">🔍</div></div>
-      <div class="album-cell" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],4)"><div class="album-em">🎵</div><div class="album-ov">🔍</div></div>
+      <div class="album-cell" role="button" tabindex="0" aria-label="Abrir item da galeria 1" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],0,this)"><div class="album-em">🌊</div><div class="album-ov">🔍</div></div>
+      <div class="album-cell" role="button" tabindex="0" aria-label="Abrir item da galeria 2" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],1,this)"><div class="album-em">🎨</div><div class="album-ov">🔍</div></div>
+      <div class="album-cell" role="button" tabindex="0" aria-label="Abrir item da galeria 3" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],2,this)"><div class="album-em">🌳</div><div class="album-ov">🔍</div></div>
+      <div class="album-cell" role="button" tabindex="0" aria-label="Abrir item da galeria 4" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],3,this)"><div class="album-em">🌇</div><div class="album-ov">🔍</div></div>
+      <div class="album-cell" role="button" tabindex="0" aria-label="Abrir item da galeria 5" onclick="openLb(['🌊','🎨','🌳','🌇','🎵','🏔️'],4,this)"><div class="album-em">🎵</div><div class="album-ov">🔍</div></div>
       <div class="album-cell" onclick="toast('📸 +48 fotos no álbum')" style="position:relative">
         <div class="album-em" style="opacity:.35">🏔️</div>
         <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700">+48</div>
@@ -1452,8 +1493,8 @@ body {
     <div style="padding:10px 13px">
       <div style="display:flex;gap:7px;align-items:center">
         <div class="av ava" style="width:28px;height:28px;font-size:.7rem">A</div>
-        <input class="cmt-inp" placeholder="Deixar um recado…" onkeypress="if(event.key==='Enter'){toast('💌 Recado enviado!');this.value=''}">
-        <button class="send-btn" onclick="toast('💌 Recado enviado!')">➤</button>
+        <input class="cmt-inp" autocomplete="off" aria-label="Escrever recado fictício" placeholder="Deixar um recado…" onkeypress="if(event.key==='Enter'){toast('Recado simulado. Nada foi enviado.');this.value=''}">
+        <button class="send-btn" aria-label="Simular comentário ou recado" onclick="toast('Recado simulado. Nada foi enviado.')">➤</button>
       </div>
     </div>
   </div>
@@ -1485,43 +1526,44 @@ body {
 
 <!-- ====== CHAT ====== -->
 <div class="chat-wrap">
-  <div class="chat-panel" id="chatPanel">
+  <div class="chat-panel" id="chatPanel" role="region" aria-label="Conversas fictícias" aria-describedby="chat-simulated">
     <div class="cp-head">
       <span>💬</span>
       <span class="cp-title" id="cpTitle">Mensagens de demonstração</span>
       <div class="cp-acts">
-        <button class="cp-act" onclick="toast('✏️ Nova conversa')">✏️</button>
-        <button class="cp-act" onclick="toggleChat()">✕</button>
+        <button class="cp-act" aria-label="Simular nova conversa" onclick="toast('✏️ Nova conversa')">✏️</button>
+        <button class="cp-act" type="button" aria-label="Fechar mensagens de demonstração" onclick="toggleChat()">✕</button>
       </div>
     </div>
+    <p class="chat-simulated" id="chat-simulated">Simulação local. Nada é enviado.</p>
     <div class="cp-tabs">
       <div class="cp-tab on" onclick="showContacts(this)">Recentes</div>
       <div class="cp-tab" onclick="toast('🟢 3 contatos online');switchTab(this)">Online (3)</div>
       <div class="cp-tab" onclick="toast('👥 Grupos em breve!');switchTab(this)">Grupos</div>
     </div>
-    <div class="cp-search"><input type="text" placeholder="🔍 Buscar conversa…" oninput="filterContacts(this.value)"></div>
+    <div class="cp-search"><input type="text" autocomplete="off" aria-label="Buscar conversa fictícia" placeholder="🔍 Buscar conversa…" oninput="filterContacts(this.value)"></div>
     <div class="contact-list" id="contactList">
-      <div class="contact" data-name="Marcos" onclick="openDm('Marcos',['Vai aparecer no sábado?? 🎉','O aniversário vai ser incrível!'])">
+      <div class="contact" data-name="Marcos" role="button" tabindex="0" aria-label="Conversar com Marcos" onclick="openDm('Marcos',['Vai aparecer no sábado?? 🎉','O aniversário vai ser incrível!'],this)">
         <div class="c-av-wrap"><div class="av avc" style="width:36px;height:36px;font-size:.86rem">M</div><div class="c-online"></div></div>
         <div class="c-inf"><div class="c-nm">Marcos Vinicius</div><div class="c-prev">Vai aparecer no sábado?? 🎉</div></div>
         <div class="c-meta"><div class="c-time">há 2h</div><div class="c-unread">2</div></div>
       </div>
-      <div class="contact" data-name="Luísa" onclick="openDm('Luísa',['Obrigada pela curtida! 😊','Precisamos nos ver logo!'])">
+      <div class="contact" data-name="Luísa" role="button" tabindex="0" aria-label="Conversar com Luísa" onclick="openDm('Luísa',['Obrigada pela curtida! 😊','Precisamos nos ver logo!'],this)">
         <div class="c-av-wrap"><div class="av avb" style="width:36px;height:36px;font-size:.86rem">L</div><div class="c-online"></div></div>
         <div class="c-inf"><div class="c-nm">Luísa Mendonça</div><div class="c-prev">Obrigada pela curtida! 😊</div></div>
         <div class="c-meta"><div class="c-time">há 5h</div></div>
       </div>
-      <div class="contact" data-name="Rafael" onclick="openDm('Rafael',['kkkkk verdade demais!','Esse me conta tá incrível!'])">
+      <div class="contact" data-name="Rafael" role="button" tabindex="0" aria-label="Conversar com Rafael" onclick="openDm('Rafael',['kkkkk verdade demais!','Esse me conta tá incrível!'],this)">
         <div class="c-av-wrap"><div class="av avd" style="width:36px;height:36px;font-size:.86rem">R</div></div>
         <div class="c-inf"><div class="c-nm">Rafael Borges</div><div class="c-prev">kkkkk verdade demais!</div></div>
         <div class="c-meta"><div class="c-time">ontem</div></div>
       </div>
-      <div class="contact" data-name="Julia" onclick="openDm('Julia',['Era tão bom mesmo 😭','Vamos combinar de sair!'])">
+      <div class="contact" data-name="Julia" role="button" tabindex="0" aria-label="Conversar com Julia" onclick="openDm('Julia',['Era tão bom mesmo 😭','Vamos combinar de sair!'],this)">
         <div class="c-av-wrap"><div class="av ave" style="width:36px;height:36px;font-size:.86rem">J</div></div>
         <div class="c-inf"><div class="c-nm">Julia Ramos</div><div class="c-prev">Era tão bom mesmo 😭</div></div>
         <div class="c-meta"><div class="c-time">ontem</div></div>
       </div>
-      <div class="contact" data-name="Pedro" onclick="openDm('Pedro',['Precisamos marcar um café!','Tô com saudades!'])">
+      <div class="contact" data-name="Pedro" role="button" tabindex="0" aria-label="Conversar com Pedro" onclick="openDm('Pedro',['Precisamos marcar um café!','Tô com saudades!'],this)">
         <div class="c-av-wrap"><div class="av avf" style="width:36px;height:36px;font-size:.86rem">P</div></div>
         <div class="c-inf"><div class="c-nm">Pedro Almeida</div><div class="c-prev">Precisamos marcar um café!</div></div>
         <div class="c-meta"><div class="c-time">há 2d</div></div>
@@ -1529,7 +1571,7 @@ body {
     </div>
     <div class="msg-area" id="msgArea">
       <div class="msg-head">
-        <button class="msg-back" onclick="backToContacts()">←</button>
+        <button class="msg-back" type="button" aria-label="Voltar às conversas" onclick="backToContacts()">←</button>
         <div class="msg-hd-inf">
           <div class="msg-hd-nm" id="dmName">Marcos</div>
           <div class="msg-hd-st" id="dmSt">● Online agora</div>
@@ -1540,16 +1582,16 @@ body {
           <div class="mha" onclick="toast('👤 Ver perfil')">👤</div>
         </div>
       </div>
-      <div class="messages" id="messages"></div>
+      <div class="messages" id="messages" role="log" aria-label="Histórico fictício da conversa"></div>
       <div class="msg-input-row">
-        <button class="msg-ico" onclick="toast('😊 Emojis')">😊</button>
-        <textarea class="msg-inp" id="msgInp" placeholder="Mensagem…" rows="1" onkeypress="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMsg()}"></textarea>
-        <button class="msg-ico" onclick="toast('📎 Anexar arquivo')">📎</button>
-        <button class="send-btn" onclick="sendMsg()">➤</button>
+        <button class="msg-ico" aria-label="Simular escolha de emojis" onclick="toast('😊 Emojis')">😊</button>
+        <textarea class="msg-inp" id="msgInp" autocomplete="off" aria-label="Texto da mensagem fictícia" placeholder="Mensagem…" rows="1" onkeypress="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMsg()}"></textarea>
+        <button class="msg-ico" aria-label="Anexos indisponíveis nesta demonstração" onclick="toast('Anexos indisponíveis nesta demonstração.')">📎</button>
+        <button class="send-btn" type="button" aria-label="Simular mensagem nesta conversa" onclick="sendMsg()">➤</button>
       </div>
     </div>
   </div>
-  <button class="chat-fab" onclick="toggleChat()">💬<div class="fab-b">2</div></button>
+  <button class="chat-fab" type="button" data-chat-launcher aria-label="Mensagens de demonstração" aria-controls="chatPanel" aria-expanded="false" onclick="toggleChat(this)">💬<div class="fab-b" aria-hidden="true">2</div></button>
 </div>
 
 <script>
@@ -1663,17 +1705,17 @@ function publishPost() {
     + '<div class="av ava" style="width:42px;height:42px;font-size:.92rem">A</div>'
     + '<div class="ph-inf"><div class="ph-name">Ana Carolina</div>'
     + '<div class="ph-meta"><span>agora</span>·<span>' + escHtml(priv) + '</span></div></div>'
-    + '<button class="more-btn" onclick="toast(\'⋯ Opções do post\')">⋯</button></div>'
+    + '<button class="more-btn" aria-label="Opções da publicação fictícia" onclick="toast(\'⋯ Opções do post\')">⋯</button></div>'
     + '<div class="pb">' + formatted + '</div>'
     + '<div class="pr">'
     + '<button class="pr-btn" onclick="toggleLike(this)">❤️ 0</button>'
     + '<button class="pr-btn" onclick="toggleCmt(this)">💬 0</button>'
-    + '<button class="pr-btn" onclick="toast(\'↗️ Link copiado!\')">↗️ Compartilhar</button>'
+    + '<button class="pr-btn" onclick="toast(\'Compartilhamento indisponível nesta demonstração.\')">↗️ Compartilhar</button>'
     + '<button class="pr-btn" onclick="toggleSave(this)">🔖 Salvar</button></div>'
     + '<div class="cmts"><div class="cmt-row">'
     + '<div class="av ava" style="width:28px;height:28px;font-size:.72rem">A</div>'
-    + '<input class="cmt-inp" placeholder="Escrever comentário…" onkeypress="if(event.key===\'Enter\')sendCmt(event.target)">'
-    + '<button class="send-btn" onclick="sendCmt(this.previousElementSibling)">➤</button></div></div>';
+    + '<input class="cmt-inp" autocomplete="off" aria-label="Escrever comentário fictício" placeholder="Escrever comentário…" onkeypress="if(event.key===\'Enter\')sendCmt(event.target)">'
+    + '<button class="send-btn" aria-label="Simular comentário ou recado" onclick="sendCmt(this.previousElementSibling)">➤</button></div></div>';
   feed.insertBefore(post, feed.firstChild);
   ta.value = '';
   toast('✅ Post publicado!');
@@ -1720,13 +1762,21 @@ function joinComm(el, name) {
 }
 
 /* ─── LIGHTBOX ─── */
-let lbArr = [], lbIdx = 0;
-function openLb(arr, idx) {
+let lbArr = [], lbIdx = 0, lbOpener = null;
+function openLb(arr, idx, trigger = null) {
+  lbOpener = trigger || document.activeElement;
   lbArr = arr; lbIdx = idx;
   document.getElementById('lbEm').textContent = arr[idx];
   document.getElementById('lb').classList.add('open');
+  document.querySelector('.lb-close').focus();
 }
-function closeLb() { document.getElementById('lb').classList.remove('open'); }
+function closeLb() {
+  const lb = document.getElementById('lb');
+  if (!lb.classList.contains('open')) return;
+  lb.classList.remove('open');
+  lbOpener?.focus();
+  lbOpener = null;
+}
 function lbNav(d) {
   lbIdx = (lbIdx + d + lbArr.length) % lbArr.length;
   const em = document.getElementById('lbEm');
@@ -1742,14 +1792,39 @@ document.getElementById('lb').addEventListener('click', function(e) {
 /* ─── CHAT ─── */
 let chatOpen = false;
 let curDm = null;
+let chatOpener = null;
+let lastContact = null;
 const conversations = new Map();
 const replies = ['😄 Que ótimo!', 'Verdade! 💯', 'kkkkk demais!', 'Saudades! 🥰', 'Combinado! 🤙', 'Que bom! ☺️', '😂 Minha vida!', 'Conta mais! 👀'];
 
-function toggleChat() {
+function toggleChat(launcher) {
   chatOpen = !chatOpen;
-  document.getElementById('chatPanel').classList.toggle('open', chatOpen);
-  if (chatOpen && notifOpen) { notifOpen = false; document.getElementById('notifPanel').classList.remove('open'); }
+  const panel = document.getElementById('chatPanel');
+  panel.classList.toggle('open', chatOpen);
+  document.querySelectorAll('[data-chat-launcher]').forEach(button =>
+    button.setAttribute('aria-expanded', String(chatOpen)));
+  if (chatOpen) {
+    chatOpener = launcher || document.querySelector('.chat-fab');
+    if (notifOpen) { notifOpen = false; document.getElementById('notifPanel').classList.remove('open'); }
+    panel.querySelector(curDm ? '#msgInp' : '.cp-search input').focus();
+  } else {
+    chatOpener?.focus();
+    chatOpener = null;
+  }
 }
+
+document.getElementById('chatPanel').addEventListener('keydown', e => {
+  if (e.key === 'Escape' && chatOpen) {
+    e.preventDefault();
+    toggleChat();
+    return;
+  }
+  const contact = e.target.closest('.contact');
+  if (contact && (e.key === 'Enter' || e.key === ' ')) {
+    e.preventDefault();
+    contact.click();
+  }
+});
 function showContacts(tab) {
   document.querySelectorAll('.cp-tab').forEach(t => t.classList.remove('on'));
   if (tab) tab.classList.add('on');
@@ -1781,7 +1856,8 @@ function appendDmMessage(name, message) {
   messages.appendChild(bubble);
   messages.scrollTop = messages.scrollHeight;
 }
-function openDm(name, history = ['Olá! 👋']) {
+function openDm(name, history = ['Olá! 👋'], trigger = null) {
+  lastContact = trigger;
   if (curDm !== name) document.getElementById('msgInp').value = '';
   curDm = name;
   document.getElementById('contactList').style.display = 'none';
@@ -1796,7 +1872,12 @@ function openDm(name, history = ['Olá! 👋']) {
   conversations.get(name).forEach(message => appendDmMessage(name, message));
   document.getElementById('msgInp').focus();
 }
-function backToContacts() { showContacts(); }
+function backToContacts() {
+  const previousContact = lastContact;
+  showContacts(document.querySelector('.cp-tabs .cp-tab'));
+  if (previousContact && previousContact.getClientRects().length) previousContact.focus();
+  else document.querySelector('.cp-search input').focus();
+}
 function sendMsg() {
   const input = document.getElementById('msgInp');
   const text = input.value.trim();
@@ -1830,8 +1911,34 @@ function escHtml(str) {
 }
 
 /* ─── KEYBOARD ─── */
+document.querySelectorAll('div.tb-ico[onclick],.cp-tab[onclick],.mha[onclick]').forEach((button) => {
+  button.setAttribute('role', 'button');
+  button.tabIndex = 0;
+});
+const iconLabels = ['Notificações fictícias', 'Marketplace indisponível', 'Configurações indisponíveis'];
+document.querySelectorAll('div.tb-ico[onclick]').forEach((button, i) => button.setAttribute('aria-label', iconLabels[i]));
+const actionLabels = ['Simular chamada de voz', 'Simular chamada de vídeo', 'Ver perfil fictício'];
+document.querySelectorAll('.mha').forEach((button, i) => button.setAttribute('aria-label', actionLabels[i]));
+
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') { closeLb(); }
+  const lb = document.getElementById('lb');
+  if (lb.classList.contains('open')) {
+    if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault(); lbNav(e.key === 'ArrowLeft' ? -1 : 1);
+    }
+    if (e.key === 'Tab') {
+      const buttons = [...lb.querySelectorAll('button')];
+      if (e.shiftKey && document.activeElement === buttons[0]) {
+        e.preventDefault(); buttons.at(-1).focus();
+      } else if (!e.shiftKey && document.activeElement === buttons.at(-1)) {
+        e.preventDefault(); buttons[0].focus();
+      }
+    }
+    return;
+  }
+  const button = e.target.closest('.mi[role=button],.album-cell[role=button],.cp-tab[role=button],.mha[role=button],.tb-ico[role=button]');
+  if (button && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); button.click(); }
 });
 </script>
 </body>
